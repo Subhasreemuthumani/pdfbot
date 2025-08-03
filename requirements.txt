@@ -1,0 +1,7 @@
+langchain-community
+langchain
+huggingface-hub
+transformers
+torch
+faiss-cpu
+python-dotenv
